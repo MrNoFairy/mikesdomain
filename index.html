@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Dont look at my shit -->
+<head>
+    <meta charset="UTF-8">
+    <title>mikesdomain</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        body {
+            background: url('domain.png') no-repeat center center;
+            background-size: cover;
+            font-family: arial;
+            color: black;
+        }
+
+        .text-top-center {
+            position: absolute;
+            top: 5%;
+            left: 50%;
+            font-size: calc(3vw + 3vh);
+			transform: translateX(-50%);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+			color: red;
+			white-space: nowrap;
+        }
+
+        .text-bottom-center {
+            position: absolute;
+            bottom: 5%;
+            left: 50%;
+			font-size: calc(4vw + 4vh);
+            transform: translateX(-50%);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+			color: red;
+			white-space: nowrap;
+		}
+
+        @media (max-width: 1000px) {
+            .text-top-center,
+            .text-bottom-center
+        }
+    </style>
+</head>
+<body>
+    <div class="text-top-center">welcome to mikesdomain</div>
+    <div class="text-bottom-center">now fuck off!</div>
+</body>
+</html>
